@@ -1,5 +1,5 @@
 {
-    "version": "0.17.0",
+    "version": "0.17.1",
     "description": "A terminal markdown reader that actually looks good",
     "homepage": "https://github.com/borghei/ink",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/borghei/ink/releases/download/v0.17.0/ink-windows-amd64.exe",
-            "hash": "75e96f42f24ed233f864cd540be6e57a743f933413e69145b79f5b8ce0415fe7",
+            "url": "https://github.com/borghei/ink/releases/download/v0.17.1/ink-windows-amd64.exe",
+            "hash": "1a50c290e7610557c1bca40cc9ee6e495934b36960439e0c582a2e50baaed042",
             "bin": [
                 [
                     "ink-windows-amd64.exe",
@@ -18,8 +18,8 @@
             ]
         },
         "arm64": {
-            "url": "https://github.com/borghei/ink/releases/download/v0.17.0/ink-windows-arm64.exe",
-            "hash": "d912ce3bb0f50be5fb51fd37e309ed0d015c0952fd6bcccd2eb7344c067f7edb",
+            "url": "https://github.com/borghei/ink/releases/download/v0.17.1/ink-windows-arm64.exe",
+            "hash": "ca465c4d6ed79d6517d588e094bf02aa753970555fe2bd8c8ed949bb5f25a361",
             "bin": [
                 [
                     "ink-windows-arm64.exe",
